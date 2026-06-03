@@ -1,0 +1,17 @@
+{
+  "name": "dr-causa-ganha",
+  "version": "1.0.0",
+  "description": "DR CAUSA GANHA — Assistente Jurídico Inteligente",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0"
+  },
+  "keywords": ["juridico", "assistente", "ia", "brasil"],
+  "author": "DR CAUSA GANHA",
+  "license": "UNLICENSED"
+}
